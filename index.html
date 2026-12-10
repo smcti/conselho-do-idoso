@@ -5,96 +5,98 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Conselho Municipal dos Direitos da Pessoa Idosa – Pato Branco</title>
   <meta name="description" content="Pato Branco, Cidade Amiga do Idoso: certificação, plano, doações e documentos do Conselho Municipal dos Direitos da Pessoa Idosa.">
-  <link href="dist/output.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/x-icon" href="src/images/Icone.png">
 </head>
 <body>
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Ir para o conteúdo</a>
+  <a href="#conteudo" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de serviços do município -->
-  <div class="bg-brand-dark text-white text-sm">
-    <div class="wrap flex flex-col sm:flex-row sm:justify-center gap-x-8 gap-y-1 py-2">
-      <a class="hover:underline" href="https://patobranco.pr.gov.br/" target="_blank" rel="noopener"><i class="bi bi-house-fill mr-1"></i>Website Oficial de Pato Branco</a>
-      <a class="hover:underline" href="https://patobranco.pr.gov.br/falacidadao/" target="_blank" rel="noopener"><i class="bi bi-telephone-fill mr-1"></i>156 – Atendimento ao Cidadão</a>
-      <a class="hover:underline" href="http://pronimtb.patobranco.pr.gov.br:8087/pronimtb/index.html" target="_blank" rel="noopener"><i class="bi bi-info-circle-fill mr-1"></i>Portal da Transparência</a>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="https://patobranco.pr.gov.br/" target="_blank" rel="noopener"><i class="bi bi-house-fill"></i>Website Oficial de Pato Branco</a>
+      <a href="https://patobranco.pr.gov.br/falacidadao/" target="_blank" rel="noopener"><i class="bi bi-telephone-fill"></i>156 – Atendimento ao Cidadão</a>
+      <a href="http://pronimtb.patobranco.pr.gov.br:8087/pronimtb/index.html" target="_blank" rel="noopener"><i class="bi bi-info-circle-fill"></i>Portal da Transparência</a>
     </div>
   </div>
 
   <!-- Navegação principal -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <nav class="wrap flex items-center justify-between h-16" aria-label="Principal">
-      <a href="#inicio" class="flex items-center gap-3 font-bold text-brand-dark">
-        <img src="src/images/Icone.png" alt="" class="h-10 w-10 object-contain">
-        <span class="leading-tight text-base">Conselho do Idoso<br><span class="font-normal text-sm">Pato Branco</span></span>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Principal">
+      <a href="#inicio" class="brand">
+        <img src="src/images/Icone.png" alt="">
+        <span class="brand-text">Conselho do Idoso<br><small>Pato Branco</small></span>
       </a>
-      <button id="menu-btn" class="md:hidden text-3xl text-brand-dark p-2" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i class="bi bi-list"></i></button>
-      <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 w-full md:w-auto flex-col md:flex-row bg-white md:bg-transparent border-b md:border-0 border-slate-200 p-4 md:p-0 gap-1 md:gap-2 font-bold text-brand-dark">
-        <li><a class="block px-3 py-2 rounded-lg hover:bg-brand-light" href="#sobre">O programa</a></li>
-        <li><a class="block px-3 py-2 rounded-lg hover:bg-brand-light" href="#certificacao">Certificação</a></li>
-        <li><a class="block px-3 py-2 rounded-lg hover:bg-brand-light" href="#servicos">Serviços</a></li>
-        <li><a class="block px-3 py-2 rounded-lg hover:bg-brand-light" href="#doacoes">Doações</a></li>
-        <li><a class="block px-3 py-2 rounded-lg hover:bg-brand-light" href="#documentos">Documentos</a></li>
-        <li><a class="block px-3 py-2 rounded-lg bg-accent text-white hover:bg-accent-dark" href="#contato">Contato</a></li>
+      <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i class="bi bi-list"></i></button>
+      <ul id="menu" class="menu">
+        <li><a href="#sobre">O programa</a></li>
+        <li><a href="#certificacao">Certificação</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#doacoes">Doações</a></li>
+        <li><a href="#documentos">Documentos</a></li>
+        <li><a class="menu-cta" href="#contato">Contato</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="conteudo">
     <!-- Hero -->
-    <section id="inicio" class="relative isolate">
-      <img src="src/images/banner.png" alt="" class="absolute inset-0 -z-10 h-full w-full object-cover">
-      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-brand-dark/90 via-brand-dark/70 to-transparent"></div>
-      <div class="wrap py-20 md:py-32 text-white">
-        <p class="inline-block rounded-full bg-white/15 px-4 py-1 text-base mb-5"><i class="bi bi-patch-check-fill mr-1"></i>Certificada pela OMS e OPAS desde 2018</p>
-        <h1 class="text-4xl md:text-6xl font-bold leading-tight max-w-3xl">Pato Branco, Cidade Amiga do Idoso</h1>
-        <p class="mt-5 text-xl max-w-2xl">Uma cidade pensada para envelhecer bem: com saúde, participação e segurança para quem já fez tanto por ela.</p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#doacoes" class="btn-primary"><i class="bi bi-heart-fill"></i>Quero doar</a>
-          <a href="src/files/PLANO-CIDADE-AMIGA-DO-IDOSO.pdf" target="_blank" rel="noopener" class="btn bg-white text-brand-dark hover:bg-brand-light"><i class="bi bi-file-earmark-pdf"></i>Plano da Cidade Amiga do Idoso</a>
+    <section id="inicio" class="hero">
+      <img src="src/images/banner.png" alt="" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="wrap">
+        <p class="hero-badge"><i class="bi bi-patch-check-fill"></i>Certificada pela OMS e OPAS desde 2018</p>
+        <h1>Pato Branco, Cidade Amiga do Idoso</h1>
+        <p class="hero-lead">Uma cidade pensada para envelhecer bem: com saúde, participação e segurança para quem já fez tanto por ela.</p>
+        <div class="hero-actions">
+          <a href="#doacoes" class="btn btn-primary"><i class="bi bi-heart-fill"></i>Quero doar</a>
+          <a href="src/files/PLANO-CIDADE-AMIGA-DO-IDOSO.pdf" target="_blank" rel="noopener" class="btn btn-white"><i class="bi bi-file-earmark-pdf"></i>Plano da Cidade Amiga do Idoso</a>
         </div>
       </div>
     </section>
 
     <!-- Sobre -->
     <section id="sobre" class="section">
-      <div class="wrap grid lg:grid-cols-2 gap-10 items-start">
-        <div class="aspect-video h-full w-full overflow-hidden rounded-2xl shadow-lg bg-black">
-          <iframe class="h-full w-full" src="https://www.youtube.com/embed/hECEdpFMT5g" title="Vídeo: Pato Branco, Cidade Amiga do Idoso" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <div class="wrap about-grid">
+        <div class="video-box">
+          <iframe src="https://www.youtube.com/embed/hECEdpFMT5g" title="Vídeo: Pato Branco, Cidade Amiga do Idoso" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
         <div>
           <h2 class="section-title">Cidades e comunidades amigáveis com a pessoa idosa</h2>
           <p class="prose-text">O Programa Cidades e Comunidades Amigáveis com a Pessoa Idosa em Pato Branco foi implantado através de uma parceria dos clubes Rotary de Pato Branco, a Prefeitura Municipal e entidades de atendimento da pessoa idosa. Seu principal objetivo é incentivar o município a adotar medidas que garantam um envelhecimento ativo e que também aumentem a qualidade de vida da pessoa idosa. Ao aderir ao programa, o município terá prioridade no recebimento de recursos oriundos do Fundo Nacional de Apoio ao Desenvolvimento Urbano.</p>
-          <a href="src/files/PLANO-CIDADE-AMIGA-DO-IDOSO.pdf" target="_blank" rel="noopener" class="btn-outline mt-6"><i class="bi bi-download"></i>Baixar o Plano da Cidade Amiga do Idoso</a>
+          <a href="src/files/PLANO-CIDADE-AMIGA-DO-IDOSO.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="bi bi-download"></i>Baixar o Plano da Cidade Amiga do Idoso</a>
         </div>
       </div>
-      <div class="wrap mt-12 grid sm:grid-cols-3 gap-4">
-        <div class="card"><i class="bi bi-heart-pulse text-3xl text-accent"></i><h3 class="subtitle mt-2">Saúde</h3><p class="text-base">Cuidado e prevenção para uma vida longa e ativa.</p></div>
-        <div class="card"><i class="bi bi-people text-3xl text-accent"></i><h3 class="subtitle mt-2">Participação</h3><p class="text-base">Voz na vida da cidade, do bairro e da política.</p></div>
-        <div class="card"><i class="bi bi-shield-check text-3xl text-accent"></i><h3 class="subtitle mt-2">Segurança</h3><p class="text-base">Direitos respeitados e proteção em todas as fases.</p></div>
+      <div class="wrap features">
+        <div class="card"><i class="bi bi-heart-pulse feature-icon"></i><h3 class="subtitle">Saúde</h3><p class="text-base">Cuidado e prevenção para uma vida longa e ativa.</p></div>
+        <div class="card"><i class="bi bi-people feature-icon"></i><h3 class="subtitle">Participação</h3><p class="text-base">Voz na vida da cidade, do bairro e da política.</p></div>
+        <div class="card"><i class="bi bi-shield-check feature-icon"></i><h3 class="subtitle">Segurança</h3><p class="text-base">Direitos respeitados e proteção em todas as fases.</p></div>
       </div>
     </section>
-
 
     <!-- Certificação -->
     <section id="certificacao" class="section bg-brand-light">
       <div class="wrap">
         <h2 class="section-title">Processo de Certificação</h2>
-        <div class="grid lg:grid-cols-5 gap-10">
-          <div class="lg:col-span-3 space-y-4">
+        <div class="cert-grid">
+          <div class="cert-text">
             <p>A Organização Mundial da Saúde – OMS, desde 2008, certifica os municípios que adaptam suas estruturas e serviços para que sejam acessíveis a pessoa idosa, promovendo sua inclusão.</p>
             <p>O reconhecimento “Cidades e Comunidades Amigáveis com a Pessoa Idosa” é dado pela OMS às cidades que desenvolvem ações que estimulam o envelhecimento ativo, desenvolvendo ações que proporcionem oportunidades para saúde, participação e segurança, a fim de aumentar as condições de qualidade de vida no envelhecimento, levando em conta as diferentes necessidades e capacidades do idoso. De acordo com a OMS a definição de envelhecimento ativo inclui esses pilares – saúde, participação e segurança, porque reconhece que um envelhecimento ativo requer que o idoso tenha a oportunidade de participar da vida da cidade, das atividades do bairro, da vida política, seja ouvido por sua família e tenha seus direitos respeitados.</p>
             <p>A ideia de Cidades Amigáveis com a Pessoa Idosa teve início no 18º Congresso Mundial de Gerontologia, no Rio de Janeiro, em 2005. Três anos depois, foi lançado internacionalmente um manual (com uma versão disponível em português) que detalha o que os municípios devem fazer para conseguir o reconhecimento. A primeira atitude é formar grupos de idosos para que a opinião deles seja ouvida a fim de atender suas necessidades.</p>
           </div>
-          <ol class="lg:col-span-2 relative border-l-4 border-brand/30 ml-3 space-y-8 self-start" aria-label="Linha do tempo">
-            <li class="pl-6 relative"><span class="absolute -left-[14px] top-1 h-6 w-6 rounded-full bg-brand ring-4 ring-brand-light"></span><p class="subtitle">2005</p><p class="text-base">A ideia nasce no 18º Congresso Mundial de Gerontologia, no Rio de Janeiro.</p></li>
-            <li class="pl-6 relative"><span class="absolute -left-[14px] top-1 h-6 w-6 rounded-full bg-brand ring-4 ring-brand-light"></span><p class="subtitle">2008</p><p class="text-base">Lançamento internacional do manual e início das certificações pela OMS.</p></li>
-            <li class="pl-6 relative"><span class="absolute -left-[14px] top-1 h-6 w-6 rounded-full bg-accent ring-4 ring-brand-light"></span><p class="subtitle text-accent">19 de junho de 2018</p><p class="text-base">Pato Branco recebe a certificação, uma conquista inédita no Paraná.</p></li>
+          <ol class="timeline" aria-label="Linha do tempo">
+            <li><span class="timeline-dot"></span><p class="subtitle">2005</p><p class="text-base">A ideia nasce no 18º Congresso Mundial de Gerontologia, no Rio de Janeiro.</p></li>
+            <li><span class="timeline-dot"></span><p class="subtitle">2008</p><p class="text-base">Lançamento internacional do manual e início das certificações pela OMS.</p></li>
+            <li><span class="timeline-dot accent"></span><p class="subtitle accent">19 de junho de 2018</p><p class="text-base">Pato Branco recebe a certificação, uma conquista inédita no Paraná.</p></li>
           </ol>
         </div>
 
-        <div class="card mt-12 border-l-8 border-l-accent">
-          <h3 class="section-title !text-2xl md:!text-3xl !mb-3">A Certificação</h3>
+        <div class="card cert-card">
+          <h3 class="card-title">A Certificação</h3>
           <p>No dia 19 de junho de 2018, o Município de Pato Branco, por meio da Secretaria de Assistência Social, e em parceria com o Conselho Municipal dos Direitos dos Idosos, Comissão Rotária e Universidade Tecnológica Federal do Paraná (UTFPR), recebeu, por intermédio da deputada Leandre Dal Ponte, a certificação de Cidade Amiga do Idoso, título entregue pela Organização Panamericana da Saúde (OPAS) e pela Organização Mundial da Saúde (OMS). A Certificação no Programa Cidade e Comunidades Amigáveis com a Pessoa Idosa é uma conquista inédita no Paraná, resultado de um plano de ações permanentes voltado à qualidade de vida da pessoa idosa.</p>
         </div>
       </div>
@@ -106,46 +108,46 @@
         <h2 class="section-title">Serviços para a pessoa idosa</h2>
 
         <!-- Portal do Idoso -->
-        <article class="card flex flex-col md:flex-row gap-6 md:items-center bg-brand text-white border-0">
-          <i class="bi bi-compass text-6xl shrink-0"></i>
+        <article class="card portal-card">
+          <i class="bi bi-compass portal-icon"></i>
           <div>
-            <h3 class="text-2xl font-bold mb-2">Portal do Idoso de Pato Branco</h3>
+            <h3>Portal do Idoso de Pato Branco</h3>
             <p>O Portal do Idoso reúne em um só lugar o que existe de gratuito, público e de apoio institucional em Pato Branco. Ele indica à pessoa idosa e à sua família o órgão, o programa, a lei ou o serviço responsável por cada necessidade, para que ninguém precise procurar sozinho por onde começar.</p>
-            <a href="https://portaldoidoso.com/" target="_blank" rel="noopener" class="btn bg-white text-brand-dark hover:bg-brand-light mt-4"><i class="bi bi-box-arrow-up-right"></i>Acessar o Portal do Idoso</a>
+            <a href="https://portaldoidoso.com/" target="_blank" rel="noopener" class="btn btn-white"><i class="bi bi-box-arrow-up-right"></i>Acessar o Portal do Idoso</a>
           </div>
         </article>
 
-        <div class="grid lg:grid-cols-2 gap-6 mt-6">
+        <div class="services-grid">
           <!-- Transporte -->
-          <div class="flex flex-col gap-6">
-            <article class="card flex flex-col gap-4">
-              <h3 class="subtitle"><i class="bi bi-bus-front text-accent mr-2"></i>Transporte coletivo gratuito</h3>
+          <div class="stack">
+            <article class="card card-col">
+              <h3 class="subtitle"><i class="bi bi-bus-front"></i>Transporte coletivo gratuito</h3>
               <p>Pato Branco garante a gratuidade da pessoa idosa no transporte coletivo, conforme a Lei nº 5.720/2021. A medida foi restabelecida por decreto municipal e facilita o acesso a consultas, atividades e ao convívio com a comunidade.</p>
-              <div class="flex flex-wrap gap-3">
-                <a href="https://sapl.patobranco.pr.leg.br/media/sapl/public/materialegislativa/2019/3176/166-2019_-_lei_no_5720-2021.pdf" target="_blank" rel="noopener" class="btn-primary"><i class="bi bi-file-earmark-pdf"></i>Ler a Lei nº 5.720/2021</a>
-                <a href="https://www.ativafm.net.br/noticia/1043740/decreto-restabelece-a-gratuidade-aos-idosos-no-transporte-coletivo-de-pato-branco" target="_blank" rel="noopener" class="btn-outline"><i class="bi bi-newspaper"></i>Notícia da Ativa FM</a>
+              <div class="btn-row">
+                <a href="https://sapl.patobranco.pr.leg.br/media/sapl/public/materialegislativa/2019/3176/166-2019_-_lei_no_5720-2021.pdf" target="_blank" rel="noopener" class="btn btn-primary"><i class="bi bi-file-earmark-pdf"></i>Ler a Lei nº 5.720/2021</a>
+                <a href="https://www.ativafm.net.br/noticia/1043740/decreto-restabelece-a-gratuidade-aos-idosos-no-transporte-coletivo-de-pato-branco" target="_blank" rel="noopener" class="btn btn-outline"><i class="bi bi-newspaper"></i>Notícia da Ativa FM</a>
               </div>
             </article>
-            <article class="card flex flex-col gap-3 bg-accent-light border-accent/20">
-              <h4 class="text-xl font-bold text-brand-dark"><i class="bi bi-signpost-split text-accent mr-2"></i>Guia de locomoção de Pato Branco</h4>
+            <article class="card card-col card-alt guide-card">
+              <h4><i class="bi bi-signpost-split"></i>Guia de locomoção de Pato Branco</h4>
               <p>Quer saber como se locomover pela cidade? O guia apresenta o transporte público de Pato Branco, com referência ao Cartão TUPA e às normas de locomoção.</p>
-              <div><a href="https://otimizapro.com/tarifa/pr/pato-branco/como-se-locomover" target="_blank" rel="noopener" class="btn-outline"><i class="bi bi-box-arrow-up-right"></i>Abrir o guia</a></div>
+              <div><a href="https://otimizapro.com/tarifa/pr/pato-branco/como-se-locomover" target="_blank" rel="noopener" class="btn btn-outline"><i class="bi bi-box-arrow-up-right"></i>Abrir o guia</a></div>
             </article>
           </div>
 
           <!-- Convivência -->
-          <article class="card flex flex-col gap-4">
-            <h3 class="subtitle"><i class="bi bi-people-fill text-accent mr-2"></i>Serviço de Convivência para Pessoas Idosas</h3>
+          <article class="card card-col">
+            <h3 class="subtitle"><i class="bi bi-people-fill"></i>Serviço de Convivência para Pessoas Idosas</h3>
             <p>Oferecido pela Secretaria Municipal de Assistência Social, o Serviço de Convivência é realizado nos Centros de Convivência da Pessoa Idosa, espaços de encontro e atividades para a pessoa idosa. Conheça as unidades:</p>
-            <div class="rounded-xl bg-brand-light p-4">
-              <h4 class="font-bold text-brand-dark">Unidade Jardim das Américas</h4>
-              <p class="text-base">Rua Argentina, 456 – Jardim das Américas<br>Tel/WhatsApp: <a class="underline font-bold" href="tel:+554632206058">(46) 3220-6058</a><br>E-mail: <a class="underline font-bold break-all" href="mailto:ccpessoaidosa@patobranco.pr.gov.br">ccpessoaidosa@patobranco.pr.gov.br</a><br>Seg. a sex., 8h às 12h e 13h30 às 17h30</p>
+            <div class="unit">
+              <h4>Unidade Jardim das Américas</h4>
+              <p class="text-base">Rua Argentina, 456 – Jardim das Américas<br>Tel/WhatsApp: <a class="link-bold" href="tel:+554632206058">(46) 3220-6058</a><br>E-mail: <a class="link-bold break-all" href="mailto:ccpessoaidosa@patobranco.pr.gov.br">ccpessoaidosa@patobranco.pr.gov.br</a><br>Seg. a sex., 8h às 12h e 13h30 às 17h30</p>
             </div>
-            <div class="rounded-xl bg-brand-light p-4">
-              <h4 class="font-bold text-brand-dark">Unidade Antônio Décio Clementino Machado</h4>
-              <p class="text-base">Rua 21 de Abril, S/N – São Cristóvão<br>Tel: <a class="underline font-bold" href="tel:+554632722927">(46) 3272-2927</a><br>Seg. a sex., 8h às 12h e 13h às 17h</p>
+            <div class="unit">
+              <h4>Unidade Antônio Décio Clementino Machado</h4>
+              <p class="text-base">Rua 21 de Abril, S/N – São Cristóvão<br>Tel: <a class="link-bold" href="tel:+554632722927">(46) 3272-2927</a><br>Seg. a sex., 8h às 12h e 13h às 17h</p>
             </div>
-            <div><a href="https://patobranco.pr.gov.br/secretaria-municipal-de-assistencia-social/servico-de-convivencia-da-pessoa-idosa/" target="_blank" rel="noopener" class="btn-primary"><i class="bi bi-box-arrow-up-right"></i>Ver página oficial</a></div>
+            <div><a href="https://patobranco.pr.gov.br/secretaria-municipal-de-assistencia-social/servico-de-convivencia-da-pessoa-idosa/" target="_blank" rel="noopener" class="btn btn-primary"><i class="bi bi-box-arrow-up-right"></i>Ver página oficial</a></div>
           </article>
         </div>
       </div>
@@ -155,40 +157,40 @@
     <section id="doacoes" class="section">
       <div class="wrap">
         <h2 class="section-title">Doações</h2>
-        <p class="prose-text mb-8">Sua ajuda mantém projetos que cuidam de quem já fez a sua parte pela sociedade. Há duas formas de contribuir.</p>
+        <p class="prose-text mb">Sua ajuda mantém projetos que cuidam de quem já fez a sua parte pela sociedade. Há duas formas de contribuir.</p>
 
-        <div class="grid lg:grid-cols-2 gap-6">
-          <article class="card flex flex-col gap-4">
-            <h3 class="subtitle"><i class="bi bi-receipt text-accent mr-2"></i>Doação através da Antecipação do Imposto de Renda</h3>
+        <div class="donate-grid">
+          <article class="card card-col">
+            <h3 class="subtitle"><i class="bi bi-receipt"></i>Doação através da Antecipação do Imposto de Renda</h3>
             <p>Já imaginou se você pudesse tirar um pouco do dinheiro que vai para o governo e investi-lo em uma boa causa? E se lhe dissermos que você pode? Isso mesmo, é possível direcionar parte do dinheiro do leão — que se paga no Imposto de Renda (seu ou da sua empresa) — para determinados projetos sociais, tais como o CMDIPB, que ajuda a cuidar daqueles que já fizeram sua parte pela sociedade e agora precisam da sua ajuda!</p>
             <p>Com a sua ajuda podemos continuar com nossos projetos sociais, veja alguns deles:</p>
-            <ul class="grid grid-cols-2 gap-3">
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">20</span><span class="text-sm">idosos atendidos atualmente no Centro Dia Genoefa Viganó</span></li>
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">97</span><span class="text-sm">idosas participam do Projeto Ser Mulher</span></li>
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">25</span><span class="text-sm">idosos participando de cursos de informática</span></li>
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">58</span><span class="text-sm">idosos vítimas de violência acompanhados pelo CREAS – Centro de Referência Especializado de Assistência Social</span></li>
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">20</span><span class="text-sm">vagas para idosos na Hidroterapia</span></li>
-              <li class="rounded-xl bg-brand-light p-3"><span class="block text-3xl font-bold text-brand-dark">300</span><span class="text-sm">idosos que praticam esportes de rendimento</span></li>
+            <ul class="stats">
+              <li><span class="stat-num">20</span><span class="stat-label">idosos atendidos atualmente no Centro Dia Genoefa Viganó</span></li>
+              <li><span class="stat-num">97</span><span class="stat-label">idosas participam do Projeto Ser Mulher</span></li>
+              <li><span class="stat-num">25</span><span class="stat-label">idosos participando de cursos de informática</span></li>
+              <li><span class="stat-num">58</span><span class="stat-label">idosos vítimas de violência acompanhados pelo CREAS – Centro de Referência Especializado de Assistência Social</span></li>
+              <li><span class="stat-num">20</span><span class="stat-label">vagas para idosos na Hidroterapia</span></li>
+              <li><span class="stat-num">300</span><span class="stat-label">idosos que praticam esportes de rendimento</span></li>
             </ul>
-            <p class="font-bold">Quer saber como ajudar? É fácil, veja só:</p>
-            <ol class="space-y-3">
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">1</span><span>Faça a simulação do valor que pode doar. <a class="font-bold text-accent underline" href="http://www.receita.fazenda.gov.br/Aplicacoes/ATRJO/Simulador/simulador.asp?tipoSimulador=A" target="_blank" rel="noopener">Fazer simulação</a></span></li>
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">2</span><span>Preencha o formulário com seus dados.</span></li>
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">3</span><span>Faça o pagamento do boleto gerado no banco.</span></li>
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">4</span><span>Pronto! Agora é só declarar o valor na sua declaração do IR.</span></li>
+            <p class="text-bold">Quer saber como ajudar? É fácil, veja só:</p>
+            <ol class="steps">
+              <li><span class="step-num">1</span><span>Faça a simulação do valor que pode doar. <a class="link-bold" href="http://www.receita.fazenda.gov.br/Aplicacoes/ATRJO/Simulador/simulador.asp?tipoSimulador=A" target="_blank" rel="noopener">Fazer simulação</a></span></li>
+              <li><span class="step-num">2</span><span>Preencha o formulário com seus dados.</span></li>
+              <li><span class="step-num">3</span><span>Faça o pagamento do boleto gerado no banco.</span></li>
+              <li><span class="step-num">4</span><span>Pronto! Agora é só declarar o valor na sua declaração do IR.</span></li>
             </ol>
           </article>
 
-          <article class="card flex flex-col items-center gap-4 bg-accent-light border-accent/20">
-            <h3 class="subtitle text-center"><i class="bi bi-qr-code text-accent mr-2"></i>Doação via PIX</h3>
-            <div class="bg-white p-3 rounded-2xl shadow h-[260px] w-[260px] lg:h-[320px] lg:w-[320px]">
-              <img class="h-full w-full" src="src/images/PIX.png" alt="QR Code para doação via PIX">
+          <article class="card card-col card-alt pix-card">
+            <h3 class="subtitle"><i class="bi bi-qr-code"></i>Doação via PIX</h3>
+            <div class="pix-qr">
+              <img src="src/images/PIX.png" alt="QR Code para doação via PIX">
             </div>
-            <p class="text-center font-bold">FUNDO MUNICIPAL DA CRIANCA E DO ADOLESCENTE DE PATO BRANCO PR FIAPB</p>
-            <ol class="space-y-3 w-full max-w-md">
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">1</span><span>Abra o aplicativo do seu banco e escolha a opção de pagamento com PIX / QR CODE.</span></li>
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">2</span><span>Aponte a câmera do seu celular para o código acima.</span></li>
-              <li class="flex gap-3"><span class="shrink-0 h-8 w-8 rounded-full bg-accent text-white font-bold grid place-items-center">3</span><span>Informe o valor que deseja pagar e confirme.</span></li>
+            <p class="pix-name">FUNDO MUNICIPAL DA CRIANCA E DO ADOLESCENTE DE PATO BRANCO PR FIAPB</p>
+            <ol class="steps">
+              <li><span class="step-num">1</span><span>Abra o aplicativo do seu banco e escolha a opção de pagamento com PIX / QR CODE.</span></li>
+              <li><span class="step-num">2</span><span>Aponte a câmera do seu celular para o código acima.</span></li>
+              <li><span class="step-num">3</span><span>Informe o valor que deseja pagar e confirme.</span></li>
             </ol>
           </article>
         </div>
@@ -196,45 +198,36 @@
     </section>
 
     <!-- Documentos -->
-    <section id="documentos" class="section bg-white border-y border-slate-200">
+    <section id="documentos" class="section docs-section">
       <div class="wrap">
         <h2 class="section-title">Documentos</h2>
-        <p class="prose-text mb-8">Consulte os documentos oficiais em PDF. Eles abrem em uma nova aba.</p>
-        <div class="grid md:grid-cols-3 gap-4">
-          <a href="src/files/Regimento_Interno_CMDI.pdf" target="_blank" rel="noopener" class="card flex items-center gap-4 hover:border-brand hover:bg-brand-light transition-colors">
-            <i class="bi bi-file-earmark-pdf-fill text-4xl text-accent"></i><span class="font-bold text-brand-dark">Regimento do Conselho Municipal</span></a>
-          <a href="src/files/Estatuto_Do_Idoso.pdf" target="_blank" rel="noopener" class="card flex items-center gap-4 hover:border-brand hover:bg-brand-light transition-colors">
-            <i class="bi bi-file-earmark-pdf-fill text-4xl text-accent"></i><span class="font-bold text-brand-dark">Estatuto do Idoso</span></a>
-          <a href="src/files/PLANO_MUNICIPAL-_DA_PESSOA_IDOSA.pdf" target="_blank" rel="noopener" class="card flex items-center gap-4 hover:border-brand hover:bg-brand-light transition-colors">
-            <i class="bi bi-file-earmark-pdf-fill text-4xl text-accent"></i><span class="font-bold text-brand-dark">Plano Municipal da Pessoa Idosa</span></a>
+        <p class="prose-text mb">Consulte os documentos oficiais em PDF. Eles abrem em uma nova aba.</p>
+        <div class="docs-grid">
+          <a href="src/files/Regimento_Interno_CMDI.pdf" target="_blank" rel="noopener" class="card doc-link">
+            <i class="bi bi-file-earmark-pdf-fill"></i><span>Regimento do Conselho Municipal</span></a>
+          <a href="src/files/Estatuto_Do_Idoso.pdf" target="_blank" rel="noopener" class="card doc-link">
+            <i class="bi bi-file-earmark-pdf-fill"></i><span>Estatuto do Idoso</span></a>
+          <a href="src/files/PLANO_MUNICIPAL-_DA_PESSOA_IDOSA.pdf" target="_blank" rel="noopener" class="card doc-link">
+            <i class="bi bi-file-earmark-pdf-fill"></i><span>Plano Municipal da Pessoa Idosa</span></a>
         </div>
       </div>
     </section>
   </main>
 
   <!-- Rodapé -->
-  <footer id="contato" class="bg-brand-dark text-white scroll-mt-16">
-    <div class="wrap py-12 grid md:grid-cols-[auto_1fr] gap-8 items-center">
-      <img src="src/images/Icone.png" alt="Conselho Municipal dos Direitos da Pessoa Idosa" class="h-28 w-28 object-contain bg-white rounded-2xl p-3">
-      <div class="space-y-2">
-        <h2 class="text-2xl font-bold">Contato</h2>
-        <p><i class="bi bi-geo-alt-fill mr-2"></i><strong>Endereço:</strong> R. Teófilo Augusto Loiola, 264 - Sambugaro, Pato Branco - PR, 85502-480</p>
-        <p><i class="bi bi-telephone-fill mr-2"></i><strong>Telefone:</strong> <a class="underline" href="tel:+554632255544">(46) 3225-5544</a></p>
-        <p><i class="bi bi-envelope mr-2"></i><strong>E-mail:</strong> <a class="underline" href="mailto:sedoc@patobranco.pr.gov.br">sedoc@patobranco.pr.gov.br</a></p>
+  <footer id="contato" class="site-footer">
+    <div class="wrap footer-grid">
+      <img src="src/images/Icone.png" alt="Conselho Municipal dos Direitos da Pessoa Idosa" class="footer-logo">
+      <div class="footer-info">
+        <h2>Contato</h2>
+        <p><i class="bi bi-geo-alt-fill"></i><strong>Endereço:</strong> R. Teófilo Augusto Loiola, 264 - Sambugaro, Pato Branco - PR, 85502-480</p>
+        <p><i class="bi bi-telephone-fill"></i><strong>Telefone:</strong> <a class="link-underline" href="tel:+554632255544">(46) 3225-5544</a></p>
+        <p><i class="bi bi-envelope"></i><strong>E-mail:</strong> <a class="link-underline" href="mailto:sedoc@patobranco.pr.gov.br">sedoc@patobranco.pr.gov.br</a></p>
       </div>
     </div>
-    <div class="bg-black/25 text-center text-sm p-3">Todos os Direitos reservados. 2023 Desenvolvido por <a class="underline font-bold" href="https://patobranco.tec.br/" target="_blank" rel="noopener">SMCTI</a></div>
+    <div class="footer-bottom">Todos os Direitos reservados. 2023 Desenvolvido por <a class="link-bold" href="https://patobranco.tec.br/" target="_blank" rel="noopener">SMCTI</a></div>
   </footer>
 
-  <script>
-    const btn = document.getElementById("menu-btn"), menu = document.getElementById("menu");
-    btn.addEventListener("click", () => {
-      const open = menu.classList.toggle("hidden") === false;
-      btn.setAttribute("aria-expanded", open);
-    });
-    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
-      menu.classList.add("hidden"); btn.setAttribute("aria-expanded", "false");
-    }));
-  </script>
+  <script src="js/script.js"></script>
 </body>
 </html>
