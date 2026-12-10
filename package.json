@@ -5,7 +5,8 @@
   "description": "Site do Conselho Municipal dos Direitos da Pessoa Idosa – Pato Branco",
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "postinstall": "npm run build"
   },
   "devDependencies": {
     "@tailwindcss/aspect-ratio": "^0.4.2",
